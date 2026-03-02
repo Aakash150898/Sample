@@ -6,3 +6,6 @@ test ('day1', async({page})=> {
 test ('day2', async({page})=> {
     await page.goto('https://www.flipkart.in/')
 })
+test ('day3', async({page})=> {
+    await page.goto('https://www.myntra.in/')
+})
